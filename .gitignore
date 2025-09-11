@@ -1,0 +1,16 @@
+# Arquivo .gitignore para o projeto de processamento de imagens
+
+# 1. Ignorar todas as imagens
+*.png
+
+# 2. Ignorar o ambiente virtual do Python
+venv/
+/venv/
+
+# 3. Ignorar pastas de cache do Python
+__pycache__/
+*.pyc
+
+# 4. Outros arquivos comuns de sistema operacional ou editores
+.DS_Store
+*.idea/
