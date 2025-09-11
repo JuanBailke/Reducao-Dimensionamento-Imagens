@@ -35,7 +35,7 @@ projeto_imagens_nn/
 ├── imagens_originais/
 │   ├── imagem1.jpg
 │   └── imagem2.png
-└── processador_de_imagens.py
+└── processador.py
 ```
 As pastas ```imagens_cinza/``` e ```imagens_pb/``` serão criadas na primeira execução do script.
 
